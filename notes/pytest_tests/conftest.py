@@ -3,7 +3,7 @@ from django.test import Client
 
 from notes.models import Note
 
-from .constants import NOTES_ON_PAGE, NOTE_SLUG
+from notes.constants import NOTES_ON_PAGE, NOTE_SLUG
 
 
 @pytest.fixture
