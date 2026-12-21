@@ -1,9 +1,10 @@
 import pytest
 from django.test import Client
 
+
 from notes.models import Note
 
-from notes.constants import NOTES_ON_PAGE, NOTE_SLUG
+from notes.pytest_tests.constants import NOTES_ON_PAGE, NOTE_SLUG
 
 
 @pytest.fixture
